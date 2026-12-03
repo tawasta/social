@@ -34,6 +34,7 @@ addon | version | maintainers | summary
 [mail_toggleable_security_setting_update_email](mail_toggleable_security_setting_update_email/) | 17.0.1.0.0 |  | Allow disabling notifications about changed login, email or password
 [mail_tracking_failure_alert](mail_tracking_failure_alert/) | 17.0.1.0.0 |  | Alert user by email if message sending fails
 [mail_tracking_postmark](mail_tracking_postmark/) | 17.0.1.0.0 |  | This module integrates mail_tracking events with Postmark
+[mail_unfollow_link_account_move_hidden](mail_unfollow_link_account_move_hidden/) | 17.0.1.0.0 |  | Remove the 'Unfollow' link from invoice email footers
 [mass_mailing_email_template](mass_mailing_email_template/) | 17.0.1.0.0 |  | Edits mass mailing email template
 [mass_mailing_limited_rights_sender_group](mass_mailing_limited_rights_sender_group/) | 17.0.1.1.0 |  | Send mass mailings without seeing recipients or mailing lists
 [mass_mailing_list_sync_automation](mass_mailing_list_sync_automation/) | 17.0.1.0.0 |  | Mass Mailing List Sync Automation
