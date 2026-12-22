@@ -114,7 +114,7 @@ class MailComposeMessage(models.TransientModel):
         return lines
 
     def get_product_bom_attachments(self, order):
-        return [line.product_id for line in order.order_line]
+        return [line.product_id for line in order.order_line if line.product_id]
 
     @api.onchange("selectable_attachment_ids", "use_bom_attachments")
     def onchange_selectable_attachment_ids(self):
